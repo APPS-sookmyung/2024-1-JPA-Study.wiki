@@ -1,63 +1,22 @@
 Welcome to the 2024-1-JPA-Study wiki!
 
-# [Home](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki) 
+<html>
+<body>
+<!--StartFragment--><p><strong>주차별 스터디 계획</strong></p>
 
-## 📒 WWL (What We Learned)
-
-<details>
-<summary>🌱 Week 1: </summary>
-<div markdown="1">
-
-
-</div>
-</details>
-
-<details>
-<summary>🌱 Week 2: </summary>
-<div markdown="1">
+  | 강의일정 | 완료여부
+-- | -- | --
+1주차 | 섹션1 |  
+2주차 | 섹션2 (개발1까지) |  
+3주차 | 개발2~섹션3 |  
+4주차 | 섹션4,5 |  
+5주차 | 섹션6 |  
+6주차 | 섹션7 상품수정까지 |  
 
 
-</div>
-</details>
+<!-- notionvc: 0e2eec67-5b3f-4ccb-b703-0b52c202338c --><!--EndFragment-->
+</body>
+</html>
 
-<details>
-<summary>🌱 Week 3: </summary>
-<div markdown="1">
 
-</div>
-</details>
-
-<details>
-<summary>🌱 Week 4: </summary>
-<div markdown="1">
-
-</div>
-</details>
-
-<details>
-<summary>🌱 Week 5: </summary>
-<div markdown="1">
-
-</div>
-</details>
-
-<details>
-<summary>🌱 Week 6: </summary>
-<div markdown="1">
-
-</div>
-</details>
-
-<details>
-<summary>🌱 Week 7: </summary>
-<div markdown="1">
-
-</div>
-</details>
-
-## 🎯 Troubleshooting
-
-## 🤝 Team Rules
-
-## 📑 회의록
 
