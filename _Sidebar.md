@@ -48,12 +48,6 @@ Welcome to the 2024-1-JPA-Study wiki!
 </div>
 </details>
 
-<details>
-<summary>🌱 Week 7: </summary>
-<div markdown="1">
-
-</div>
-</details>
 
 ## 🎯 Troubleshooting
 
