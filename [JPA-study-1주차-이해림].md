@@ -42,14 +42,19 @@ _deadlock_
 (Entity는 DB 테이블과 매핑되는 객체.)
 
 * PersistenceContext(영속성 컨텍스트)
+
 영속화('객체를 관리하는 컨텍스트이다'라는 의미)되어있는 entity identity에 대해 unique한 entity instance가 존재하는 entity instance의 집합. 즉, entity 영속화에 관여하며, entity가 바로 DB로 가지 않고 entity를 저장하는 환경으로서의 역할.
+
 <참고> 스프링 프레임워크 같은 컨테이너 환경내에서의 관계도
 ![PersistenceContext관계도](https://github.com/APPS-sookmyung/2024-1-JPA-Study/assets/128566763/0902acd8-5b49-498a-98e1-71798bf94407)
 
 
 *  EntitiyManager
- DB table과 mapping된 객체인 Entity에 대한 CRUD* 작업을 수행하기 위한 method들을 제공하며 Entity의 Life Cycle과 영속성 관리등을 담당.
-CRUD*
+
+ DB table과 mapping된 객체인 Entity에 대한 _CRUD_ 작업을 수행하기 위한 method들을 제공하며 Entity의 Life Cycle과 영속성 관리등을 담당.
+
+_CRUD_
+
 - 대부분의 컴퓨터 소프트웨어가 가지는 기본적인 데이터 처리 기능 (Create, Read, Update, Delete)
 
 
