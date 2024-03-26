@@ -1,4 +1,6 @@
 1. Entity 를 정의할때 사용하는 @Id , @GeneratedValue가 언제 사용하는 / 무슨 기능을 하는 annotation 인지 조사해오기
+***
+
  일단, Entity란 데이터 모델링에서 사용되는 객체. 즉, 업무에 필요하고 유용한 정보를 저장하고 관리하기 위한 Thing.
 (DB table라고 생각하면 이해가 편함.)
 #엔터티.png
