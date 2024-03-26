@@ -7,7 +7,7 @@ Welcome to the 2024-1-JPA-Study wiki!
 <details>
 <summary>🌱 Week 1: </summary>
 <div markdown="1">
-
+- [이채은 1주차 정리](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%B1%84%EC%9D%80%5D)
 
 </div>
 </details>
