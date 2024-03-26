@@ -10,8 +10,11 @@
 쉽게 말해, Entity의 식별자는 대표할 수 있는 유일성을 만족하는 속성을 뜻함.
 
 *  @Id
- DB table은 기본적으로 유일한 값을 가지는 데 그것을 PK*라 칭함. DB는 이 유일한 키 값을 기준으로 데이터를 추출해 결과셋으로 반환. table 상에 PK가 없는 table도 있지만 대부분의 경우 반드시 PK가 존재. JPA에서도 Entity class 상에 해당 PK를 명시적으로 표시해야 되는데 그것을 @Id annotation을 이용해 이것이 PK임을 지정. 
-PK*
+
+ DB table은 기본적으로 유일한 값을 가지는 데 그것을 _PK_라 칭함. DB는 이 유일한 키 값을 기준으로 데이터를 추출해 결과셋으로 반환. table 상에 PK가 없는 table도 있지만 대부분의 경우 반드시 PK가 존재. JPA에서도 Entity class 상에 해당 PK를 명시적으로 표시해야 되는데 그것을 @Id annotation을 이용해 이것이 PK임을 지정. 
+
+_PK_
+
 - 기본키, Primary key
 - 유일성과 최소성을 만족하는 key
 - Entity를 대표할 수 있어야 함
@@ -19,12 +22,15 @@ PK*
 - 자주 변경되지 않아야 함
 
 *  @GeneratedValue
- deadlock**같은 현상을 방지하기 위해 대부분 JAVA의 Long을 주로 사용하는데 중요한 것은 대량의 요청이 유입되더라도 중복과 deadlock이 발생되지 않을 만큼 key 값이 빨리 생성되고 안전하게 관리되어야 한다는 점. 이럴 때 가장 보편적으로 사용이 되는 DB MySQL, ORACLE의 Long 타입의 key 값을 생성하는 방식이 다름.
+
+ _deadlock_같은 현상을 방지하기 위해 대부분 JAVA의 Long을 주로 사용하는데 중요한 것은 대량의 요청이 유입되더라도 중복과 deadlock이 발생되지 않을 만큼 key 값이 빨리 생성되고 안전하게 관리되어야 한다는 점. 이럴 때 가장 보편적으로 사용이 되는 DB MySQL, ORACLE의 Long 타입의 key 값을 생성하는 방식이 다름.
  먼저, MySQL의 auto increment 방식은 자동으로 새로운 레코드가 생성이 될때마다 마지막 PK 값에 +1을 해주는 방식.
 이를 위해 @GeneratedValue annotation의 strategy 속성을 GenerationType.IDENTITY로 지정해 auto increment컬럼인 것을 EntityManager에 알려줌.
  다음, ORACLE의 sequence 방식은 객체를 생성해주고 해당 sequence를 호출할때마다 기존 값의 -1이 된 값을 반환.
 이를 위해 @GeneratedValue annotation의 strategy 속성을 GenerationType.SEQUENCE로 지정해 PK값을 사용하겠다고 지정.
-deadlock**
+
+_deadlock_
+
 - 동일한 시전에 요청이 유입되었을때 DB는 table lock을 걸어 data가 변경되지 않도록 막아놓고 다른 작업을 진행. 
 예를 들어, 만약 A테이블과 B테이블이 있다면 요청1이 A테이블의 값을 변경하고 LOCK을 걸어둔 상태에서 B테이블을 사용하려하고, 요청2는 B테이블의 값을 변경하고 LOCK을 걸어둔 상태에서 A테이블을 사용하려 하다보면 우선순위를 판단할 수 없어 교착상태에 빠지게 되는데 이떄는 DB connection을 초기화 시키기 위해 system 재시작을 해야 함.
 
@@ -51,8 +57,13 @@ CRUD*
 ***
 
 > 정의
+
  데이터베이스 관리 system 또는 유사한 system*에서 상호작용의 단위. data의 정합성을 보장하기 위해 고안되 방법.
- 유사한 system*
+
+ _유사한 system_
+
  - transaction이 성공과 실패가 분명하고 상호 독립적이며 일관되고 믿을 수 있는 system을 의미.
+
 > 목적
+
  오류로부터 복구를 허용하고 DB를 일관성있게 유지하는 안정적인 작업 단위를 제공 / 동시 접근하는 여러 program간 격리를 제공. 즉, 특정 실행단위에서 오류 발생 시 전제 실행 내용을 'rollback'해주는 기능.
