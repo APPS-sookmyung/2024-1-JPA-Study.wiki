@@ -9,7 +9,7 @@ Welcome to the 2024-1-JPA-Study wiki!
 <div markdown="1">
 - [이채은 1주차 정리](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%B1%84%EC%9D%80%5D)
 - [이해림 1주차 정리](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
-- [이지은 1주차 정리] (https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%A7%80%EC%9D%80%5D)
+- [이지은 1주차 정리] [https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-1%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%A7%80%EC%9D%80%5D)
 - [주아정 1주차 정리](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EC%95%84%EC%A0%95%5D)
 
 </div>
