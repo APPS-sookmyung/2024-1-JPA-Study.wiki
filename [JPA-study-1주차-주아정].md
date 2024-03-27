@@ -2,7 +2,7 @@
 Written By [Ajeong Joo](https://github.com/ajung7038)
 
 ## 1주차 과제
-> Entity를 정의할 때 사용하는 @Id, @GeneeratedValue가 언제 사용하는/무슨 기능을 하는 annotation인지 조사해오기
+> Entity를 정의할 때 사용하는 @Id, @GeneratedValue가 언제 사용하는/무슨 기능을 하는 annotation인지 조사해오기
 ### @Id
 - 객체의 Primary Key
 - jpa는 이 id를 통해 객체를 구분한다.
