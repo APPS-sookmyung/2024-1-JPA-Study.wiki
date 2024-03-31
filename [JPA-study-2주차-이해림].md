@@ -62,3 +62,6 @@ jpa의 내장타입이기 때문에 @Embeddable
 
 @Enumerated(EnumType.ORDINAL)  디폴트 컬럼이 숫자로 들어감 (문제는 중간에 다른 상태가 생기면 망함)
 @Enumerated(EnumType.STRING) 꼭 STRING! 중간에 뭐가 들어가도 문제 없음
+
+# JPA 스터디 2주차 과제
+![다이어그램](https://github.com/APPS-sookmyung/2024-1-JPA-Study/assets/128566763/d9a001c6-652c-4c48-b048-808f338f0eb1)
