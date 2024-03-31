@@ -19,6 +19,7 @@ Welcome to the 2024-1-JPA-Study wiki!
 <summary>🌱 Week 2: </summary>
 <div markdown="1">
 - [이해림 2주차 정리](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-2%EC%A3%BC%EC%B0%A8-%EC%9D%B4%ED%95%B4%EB%A6%BC%5D)
+- [이지은 2주차 정리](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-2%EC%A3%BC%EC%B0%A8-%EC%9D%B4%EC%A7%80%EC%9D%80%5D)
 
 
 </div>
