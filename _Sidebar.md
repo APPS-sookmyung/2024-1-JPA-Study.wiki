@@ -71,4 +71,4 @@ Welcome to the 2024-1-JPA-Study wiki!
 ## 📑 회의록
 
 - [JPA study 1주차 회의록](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D%5D)
-
+- [JPA study 2주차 회의록](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-study-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D%5D)
