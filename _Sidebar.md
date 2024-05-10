@@ -65,6 +65,8 @@ Welcome to the 2024-1-JPA-Study wiki!
 <summary>🌱 Week 5: </summary>
 <div markdown="1">
 
+- [주아정 5주차 정리](https://github.com/APPS-sookmyung/2024-1-JPA-Study/wiki/%5BJPA-%EC%8A%A4%ED%84%B0%EB%94%94-5%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EC%95%84%EC%A0%95%5D)
+
 </div>
 </details>
 
