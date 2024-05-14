@@ -72,4 +72,39 @@ orderRepository.save(order);
 엔티티는 비지니스 로직이 거의 없고 서비스 계층에서 대부분의 비즈니스 로직을 처리하는 것을 트렌잭션 스크립트 패턴이라 함.
 
 ### 4)주문 기능 테스트
-_아직 오류 수정 중,,, 추후에 추가하겠습니다!_
+상품주문_재고수량초과의 int orderCount가 11인 경우 왜 실패하나?
+오더서비스에서 오더로 가고 다음 오더아이템을 만들 때 리무브소톡 비즈니스 로직이 실행 
+리무브스톡에 대해 단위 테스트가 있는 것이 별도로 존재하는 것이 중요 (강의에서는 안함, 그러나 실무에선 그렇게 하면 좋다)
+
+### 5) 주문 검색 기능 개발
+
+JPA에서 동적 쿼리를 어떻게 해결해야 하는가?
+
+ ``` java
+    public List<Order> findAll(OrderSearch orderSearch) {
+        em.createQuery("select o from order o join o.member m", Order.class)
+    }
+//오더 서치 조인 (객체이기 떄문에 참고하는 스타일로 조인)
+ ``` 
+
+만약, orderSearch의 조건이 다 있다면
+ ``` java
+         return em.createQuery("select o from order o join o.member m"+
+                "where o.status = : status"+
+                "and m.name like :name", Order.class)
+                .setParameter("status", orderSearch.getOrderStatus())
+                .setParameter("name", orderSearch.getMemberName())
+                .setMaxResults(1000) //최대 1000건
+                .getResultList();
+//  "where o.status = : status"+"and m.name like :name" 만약 이 구문이 없으면 동적 쿼리임.
+ ``` 
+
+동적 쿼리를 JPQL로 처리
+번거롭고, 실수가 많음
+
+동적 퀴리를 JPA Criteria로 처리
+치명적인 단점이 있음
+스펙을 만들 때 어떻게 하면 깔끔하게 될게 고민하는 것이 일반적인데 이 코드를 보면 유지보수성이 아예 없음
+
+그러면 어떻게 해결할 수 있을까?
+query dsl 라는 라이브러리가 있음.
